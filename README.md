@@ -7,8 +7,15 @@ A lightweight Second Life client for keypad flip phones — no full 3D graphics.
 ## Target
 
 - Android 8.0 (API 26) and up
-- Keypad / D-pad operable throughout; no touch gestures required
 - Small footprint, low memory — must run well on Android Go hardware
+
+## Input model (Joe, Dec 3, 2026)
+
+Designed for flip phones, full stop:
+
+- **D-pad keys and the Back key are the whole interface** — every screen, menu, and list is reachable and operable by D-pad focus movement and Back.
+- **No mouse. No scrolling.** Nothing may depend on a pointer, a scroll wheel, swipe, or any touch gesture. Long lists page or step by key focus, never by scroll.
+- **Theming stays in.** The Linkpoint themes (Palette, light/dark, the design packs) apply here too, adapted to keypad navigation — small scope does not mean unthemed.
 
 ## Minimum feature set (Joe's spec, Dec 3, 2026)
 
