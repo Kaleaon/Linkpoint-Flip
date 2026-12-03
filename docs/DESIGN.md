@@ -16,14 +16,20 @@ looking for nearby items to sit on. No full graphics.
 
 ## Keypad-first UX rules
 
-- Every action reachable by D-pad + soft-key. No touch gestures anywhere,
-  no long-press, no swipe, no pinch.
+- **D-pad keys and the Back key are the whole interface.** Every action
+  reachable by D-pad focus movement + soft-key + Back. No mouse, no
+  scrolling — nothing may depend on a pointer, a scroll wheel, swipe, or
+  any touch gesture. No long-press, no pinch. Long lists page or step by
+  key focus, never by scroll.
 - Lists are the primary UI shape: one column, one highlighted row, left /
   right moves between views, centre key confirms, Back returns.
 - Text entry through the keypad (T9 / multi-tap); never assume a
   software keyboard with autocorrect.
 - Nothing on screen may require reading fine print at a glance — large
   type, high contrast, one task per screen.
+- **Theming stays in.** The Linkpoint themes (Palette, light/dark, the
+  design packs) apply here too, adapted to keypad navigation — small
+  scope does not mean unthemed.
 
 ## Minimum feature set — what "minimum" means
 
